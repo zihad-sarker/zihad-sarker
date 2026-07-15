@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Zihad Ahmed Sarker 👋
 
-<!--
-**zihad-sarker/zihad-sarker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Bachelor of Information Technology Student at Australian Catholic University
 
-Here are some ideas to get you started:
+💻 Python | Java | SQL | AI Automation | Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am an Information Technology student passionate about software development, databases, automation, and artificial intelligence.
+
+I enjoy building practical projects, solving real-world problems, and continuously improving my programming skills.
+
+## Technical Skills
+
+- Python
+- Java
+- SQL
+- Database Design
+- Microsoft Access
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+- Data Analysis
+- Pandas
+- NumPy
+- Matplotlib
+
+## Featured Projects
+
+- 🛒 Supermarket Shopping Management System (Java)
+- 📊 Health Data Statistical Analysis using Python
+- 🗄️ Database Management System (Microsoft Access)
+- 🎮 Rock Paper Scissors Digital Logic Circuit (Logisim)
+
+## Certifications
+
+- Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)
+
+## Awards
+
+- Microsoft Office Specialist (MOS) World Championship 2026 Qualifier
+
+## Currently Learning
+
+- AI Automation
+- Web Development
+- Python
+- Git & GitHub
+
+## Connect with Me
+
+- LinkedIn: https://linkedin.com/in/zihadahmedsarker
